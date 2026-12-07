@@ -1,0 +1,24 @@
+includes:
+  - vendor/larastan/larastan/extension.neon
+
+parameters:
+  paths:
+    - config
+    - src
+    # Uses the AssertsActingAsContract trait, so PHPStan analyses it.
+    - tests/TestCase.php
+
+  configDirectories:
+    - config
+
+  level: max
+
+  checkBenevolentUnionTypes: true
+  checkDynamicProperties: true
+  checkMissingCallableSignature: true
+  checkMissingOverrideMethodAttribute: true
+  checkTooWideReturnTypesInProtectedAndPublicMethods: true
+  checkUninitializedProperties: true
+  reportAnyTypeWideningInVarTag: true
+  reportPossiblyNonexistentConstantArrayOffset: true
+  reportPossiblyNonexistentGeneralArrayOffset: true
