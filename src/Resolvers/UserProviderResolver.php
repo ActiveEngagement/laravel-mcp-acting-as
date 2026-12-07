@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace ActiveEngagement\McpActingAs\Resolvers;
 
 use ActiveEngagement\McpActingAs\Contracts\ResolvesActingUsers;
+use Illuminate\Config\Repository as Config;
 use Illuminate\Contracts\Auth\Authenticatable;
 use Illuminate\Contracts\Auth\Factory as Auth;
-use Illuminate\Contracts\Config\Repository as Config;
 use Override;
 
 class UserProviderResolver implements ResolvesActingUsers
