@@ -6,7 +6,7 @@ namespace ActiveEngagement\McpActingAs;
 
 use ActiveEngagement\McpActingAs\Contracts\ResolvesActingUsers;
 use ActiveEngagement\McpActingAs\Http\Middleware\ActAsRequestedUser;
-use Illuminate\Contracts\Config\Repository as Config;
+use Illuminate\Config\Repository as Config;
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Routing\Router;
 use Illuminate\Support\ServiceProvider;
